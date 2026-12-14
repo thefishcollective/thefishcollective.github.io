@@ -52,7 +52,7 @@
   title: "The BRUVs workshop – An Australia-wide synthesis of baited remote underwater video data to answer broad-scale ecological questions about fish, sharks and rays"
   authors: "Harvey et al."
   year: 2021
-  journal: "Marine Policy"
+  journal: "Marine "
   doi: "10.1016/j.marpol.2021.104430"
 
 - type: paper
@@ -298,7 +298,7 @@
   mentions: ["GlobalArchive"]
   added: 2026-11-06
 
-- type: policy
+- type: 
   title: "Making a difference through data-driven research"
   authors: "ARDC"
   year: 2020
@@ -390,7 +390,7 @@
   mentions: ["GlobalArchive", "CheckEM"]
   added: 2026-11-08
 
-# --- Policy documents mentioning GlobalArchive.org (found in Overton, added by hand 2026-11-09) ---
+# ---  documents mentioning GlobalArchive.org (found in Overton, added by hand 2026-11-09) ---
 
 - type: policy
   title: "Biodiversity and Conservation Science Annual Report"
@@ -597,7 +597,7 @@
   added: 2026-11-19
 
 - type: policy
-  title: "Independent evaluation of the implementation of marine park management plans: final report on overall findings"
+  title: "Report on findings from the independent evaluation of the implementation of the North Marine Parks Network Management Plan"
   authors: "ORIMA Research"
   year: 2026
   source: "Director of National Parks (Parks Australia), Department of Climate Change, Energy, the Environment and Water"
